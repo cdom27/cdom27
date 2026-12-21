@@ -1,7 +1,8 @@
-##### Cristian Dominguez
+Software Engineering + Design
 
-Hi there,
+Full-stack, but I enjoy solving ui design and frontend architecture problems the most.
 
-I’m a frontend-focused software engineer working at the intersection of product development, UI engineering, and visual design.
+Main: TypeScript (React, Node), Golang, Java
+Occasional: Python, Rust
 
-**Typescript, React (& Next), Node, but I also explore Go and Perl on occasion.**
+Design with Figma, Paper.design, taste-skills
